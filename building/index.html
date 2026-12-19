@@ -8,7 +8,7 @@
 	<meta name="description" content="Software development projects and builds by Sefa Kozan." />
 
 	<!-- Security Headers -->
-	<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self';" />
+	<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.npmjs.org/downloads/point/last-week/ytsave; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self';" />
 	<meta http-equiv="X-Frame-Options" content="SAMEORIGIN" />
 	<meta http-equiv="X-Content-Type-Options" content="nosniff" />
 	<meta http-equiv="Strict-Transport-Security" content="max-age=31536000; includeSubDomains" />
@@ -69,10 +69,12 @@
 							<p class="lead">December 2026</p>
 						</div>
 						<p class="lead">
-							A CLI and Node.js library for downloading YouTube videos and playlists. Downloads can be
-							saved as video or audio files. Output format and video quality are configurable through
-							command-line options or interactive prompts. The package has no npm dependencies and
-							automatically sets up any tools it needs.
+							A CLI and Node.js library for downloading YouTube videos and playlists. Downloads
+							can be saved as video or audio files. Output format and video quality are
+							configurable through command-line options or interactive prompts. ytsave has no
+							npm dependencies and automatically sets up the tools it needs.
+							<span data-npm-weekly-downloads hidden>It was downloaded
+								<span data-npm-download-count></span> times from npm in the past week.</span>
 						</p>
 						<div class="inline-links">
 							<a href="https://github.com/sefakozan/ytsave" target="_blank" rel="noreferrer">GITHUB</a>
@@ -137,6 +139,7 @@
 		</main>
 	</div>
 	<script src="../nav.js"></script>
+	<script type="module" src="../npm-downloads.js"></script>
 </body>
 
 </html>

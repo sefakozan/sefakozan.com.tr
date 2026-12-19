@@ -8,7 +8,7 @@
 	<meta name="description" content="Software development projects and builds by Sefa Kozan." />
 
 	<!-- Security Headers -->
-	<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self';" />
+	<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.npmjs.org/downloads/point/last-week/ytsave; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self';" />
 	<meta http-equiv="X-Frame-Options" content="SAMEORIGIN" />
 	<meta http-equiv="X-Content-Type-Options" content="nosniff" />
 	<meta http-equiv="Strict-Transport-Security" content="max-age=31536000; includeSubDomains" />
@@ -69,10 +69,13 @@
 							<p class="lead">Aralık 2026</p>
 						</div>
 						<p class="lead">
-							YouTube videolarını ve oynatma listelerini indirmek için geliştirilmiş bir CLI ve Node.js
-							kütüphanesidir. İndirmeler video veya ses dosyası olarak kaydedilebilir. Dosya biçimi ve
-							video kalitesi, komut satırı seçenekleriyle ya da etkileşimli menüden belirlenir. Paket npm
-							bağımlılığı içermez ve ihtiyaç duyduğu yardımcı araçları otomatik olarak hazırlar.
+							YouTube videolarını ve oynatma listelerini indirmek için geliştirilmiş bir CLI ve
+							Node.js kütüphanesidir. İndirmeler video veya ses dosyası olarak kaydedilebilir. Dosya
+							biçimi ve video kalitesi, komut satırı seçenekleriyle ya da etkileşimli menüden
+							belirlenir. ytsave npm bağımlılığı içermez ve ihtiyaç duyduğu yardımcı araçları
+							otomatik olarak hazırlar.
+							<span data-npm-weekly-downloads hidden>npm’de son bir haftada
+								<span data-npm-download-count></span> kez indirildi.</span>
 						</p>
 						<div class="inline-links">
 							<a href="https://github.com/sefakozan/ytsave" target="_blank" rel="noreferrer">GITHUB</a>
@@ -135,6 +138,7 @@
 		</main>
 	</div>
 	<script src="../../nav.js"></script>
+	<script type="module" src="../../npm-downloads.js"></script>
 </body>
 
 </html>
